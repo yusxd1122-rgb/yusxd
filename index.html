@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TKA 2026 - Masuk</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0; padding: 0;
+      background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+      display: flex; justify-content: center; align-items: center;
+      min-height: 100vh;
+    }
+    .login-card {
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      width: 100%; max-width: 380px; text-align: center;
+    }
+    .login-card h2 { color: #1e3a8a; margin-bottom: 25px; font-size: 24px; }
+    input[type="text"], input[type="password"] {
+      width: 100%; padding: 12px; margin: 10px 0;
+      border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box;
+    }
+    input:focus { border-color: #3b82f6; outline: none; }
+    button {
+      background-color: #3b82f6; color: white; padding: 14px 20px;
+      margin-top: 20px; border: none; border-radius: 6px; cursor: pointer;
+      width: 100%; font-size: 16px; font-weight: bold;
+    }
+    button:hover { background-color: #2563eb; transform: translateY(-2px); }
+    .logo { font-size: 40px; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <div class="login-card">
+    <div class="logo">📚</div>
+    <h2>Game fun by yus html pemula</h2>
+    <form action="dashboard.html" method="GET">
+      <input type="text" placeholder="Masukkan Nama Pengguna" name="yus" required>
+      <input type="password" placeholder="Masukkan Kata Sandi" name="priv" required>
+      <button type="submit">Masuk ke Dashboard</button>
+    </form>
+  </div>
+</body>
+</html>

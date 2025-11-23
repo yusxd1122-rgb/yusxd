@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #4a00e0, #8e2de2);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-box {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      padding: 30px 35px;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      width: 320px;
+      color: #fff;
+    }
+
+    h2 {
+      margin: 0 0 20px;
+      text-align: center;
+    }
+
+    .input-group {
+      margin-bottom: 15px;
+      width: 100%;
+    }
+
+    .input-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 15px;
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      background: #fff;
+      color: #4a00e0;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-login:hover {
+      background: #e2e2e2;
+    }
+
+    .footer-text {
+      margin-top: 15px;
+      text-align: center;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <h2>Login</h2>
+
+    <div class="input-group">
+      <label for="username">Username</label>
+      <input type="text" id="netlify" placeholder="Masukkan username">
+    </div>
+
+    <div class="input-group">
+      <label for="password">Password</label>
+      <input type="password" id="01" placeholder="Masukkan password">
+    </div>
+
+    <button class="btn-login">Masuk</button>
+
+    <div class="footer-text">Belum punya akun? <a href="#" style="color:#fff; font-weight:bold;">Daftar</a></div>
+  </div>
+</body>
+</html>
